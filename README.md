@@ -1,2 +1,26 @@
-# shopping-listapp
-🛒 바닐라 JS로 만든 심플한 쇼핑 리스트 웹앱 (localStorage 기반)
+# 🛒 쇼핑 리스트 앱
+
+바닐라 JavaScript로 만든 심플한 쇼핑 리스트 웹앱입니다. 빌드 과정이나 의존성 없이 HTML 파일 하나로 동작합니다.
+
+## 기능
+
+- ➕ 항목 추가 (입력 후 `추가` 버튼 또는 Enter)
+- ✅ 항목 체크 / 체크 해제
+- ❌ 항목 삭제
+- 🧹 완료된 항목 한 번에 비우기
+- 📊 전체 / 남은 항목 개수 표시
+- 💾 `localStorage`에 자동 저장 — 새로고침해도 목록 유지
+
+## 사용 방법
+
+`shopping-list.html` 파일을 브라우저에서 열기만 하면 됩니다.
+
+```bash
+# 또는 로컬 서버로 실행
+python -m http.server
+```
+
+## 기술 스택
+
+- HTML / CSS / Vanilla JavaScript
+- 브라우저 `localStorage` (데이터 영속화)
